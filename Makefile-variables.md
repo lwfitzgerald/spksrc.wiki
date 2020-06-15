@@ -5,7 +5,7 @@ Variable name|Explanation|Example
 `%_TARGET `|ability to overwrite the default target values: (CONFIGURE, BUILD, INSTALL, PATCH, PATCH, DOWNLOAD, STRIP) also every PRE_ and POST_ state|`CONFIGURE_TARGET=umurmur_configure` `POST_PATCH_TARGET=python_post_patch`
 `GNU_CONFIGURE`|Use GNU Configure (adds --host --target flags)|`GNU_CONFIGURE = 1`
 `CONFIGURE_ARGS`|add some extra flags to the configure option|`CONFIGURE_ARGS = --disable-test`
-`ADDITIONAL_%_FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`ADDITIONAL_LD_FLAGS = -L$(STAGING_INSTALL_PREFIX)/lib`
+`ADDITIONAL_%FLAGS`|add some extra flags besides the one set by spksrc values (ld, cxx, c)|`ADDITIONAL_LDFLAGS = -L$(STAGING_INSTALL_PREFIX)/lib`
 `DEPENDS`|package depends on those tools or libraries. |`DEPENDS = cross/openssl`
 `BUILD_DEPENDS`|package depends only needed for build (will not be included in spk)|`BUILD_DEPENDS = cross/ffmpeg`
 `UNSUPPORTED_ARCHS`|exclude those arches from being build|`UNSUPPORTED_ARCHS=cedarview`
